@@ -1,0 +1,32 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --color-ink: #07111f;
+    --color-sky: #5cc8ff;
+    --color-cloud: #f4f7fb;
+    --color-sun: #ffb84d;
+    --color-steel: #3b4f68;
+}
+
+@layer base {
+    body {
+        background:
+            radial-gradient(circle at top left, rgb(92 200 255 / 0.18), transparent 26%),
+            linear-gradient(180deg, #f8fbff 0%, #edf4fb 100%);
+        color: var(--color-ink);
+        min-height: 100vh;
+    }
+}
+
+@layer components {
+    .glass-panel {
+        @apply rounded-3xl border border-white/60 bg-white/75 shadow-[0_24px_80px_rgba(7,17,31,0.08)] backdrop-blur;
+    }
+}
